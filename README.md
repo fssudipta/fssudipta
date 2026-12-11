@@ -56,8 +56,8 @@ I'm a Computer Science and Engineering undergraduate student at **Bangladesh Uni
      that follows the visitor's GitHub theme. Delete the <picture>…</picture> block to remove it. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=fssudipta&background=1A1A18&border=B49A63&stroke=4A4A44&ring=B49A63&fire=B49A63&currStreakNum=F3EBDD&sideNums=F3EBDD&currStreakLabel=B49A63&sideLabels=9AA273&dates=A9A69B&date_format=M%20j%5B%2C%20Y%5D">
-    <img height="170" alt="GitHub contribution streak: total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=fssudipta&background=F3EBDD&border=B49A63&stroke=A9A69B&ring=8C7442&fire=8C7442&currStreakNum=1A1A18&sideNums=1A1A18&currStreakLabel=8C7442&sideLabels=737B55&dates=4A4A44&date_format=M%20j%5B%2C%20Y%5D">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fssudipta/fssudipta/output/streak-dark.svg">
+    <img height="170" alt="GitHub contribution streak: total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/fssudipta/fssudipta/output/streak-light.svg">
   </picture>
 </p>
 
