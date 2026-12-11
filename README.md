@@ -26,7 +26,7 @@ I'm a Computer Science and Engineering undergraduate student at **Bangladesh Uni
 
 <!-- ✎ EDIT: current activities. One line each; mark anything unfinished as "ongoing". -->
 **Currently**
-- Building **KEEPR**, a social reading and personal-library platform (in active development)
+- Building **[KEEPR](https://www.keeprdot.com/)**, a social reading and personal-library platform (in active development)
 
 <!-- ✎ EDIT: roles. Work, clubs and volunteering. -->
 **Roles**
