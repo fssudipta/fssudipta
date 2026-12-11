@@ -46,10 +46,9 @@ I'm a Computer Science and Engineering undergraduate student at **Bangladesh Uni
 | 2026 | RUET Datathon | Participant (preliminary stage, ongoing) |
 | 2025 | NASA Space Apps Challenge | **Team Leader**, SARgonauts |
 | 2025 | BUET Hult Prize | **Semifinalist** |
+| 2025 | IUT Datathon 2025 | **Team Leader** (Top 50) |
 | 2024 | BUET Hult Prize | **Semifinalist** |
-| — | CTF competition by OBSCURI7Y 2025 | **Global top 50** (team) |
-| — | Multiple CTF competitions | Participant |
-| — | IUT Datathon 2025 | Participant |
+| 2024 | CTF competition by OBSCURI7Y | **Global top 50** (team) |
 
 ## GitHub Activity
 
@@ -73,5 +72,5 @@ I'm a Computer Science and Engineering undergraduate student at **Bangladesh Uni
 - **LinkedIn:** [linkedin.com/in/fs-sudipta](https://www.linkedin.com/in/fs-sudipta/)
 - **Codeforces:** [fss_paradox](https://codeforces.com/profile/fss_paradox)
 - **LeetCode:** [fss_paradox](https://leetcode.com/u/fss_paradox/)
+- **Kaggle:** [fatimasadsudipta](https://www.kaggle.com/fatimasadsudipta)
 <!-- - **CTFtime:** [team name](CTFTIME_URL) -->
-- **Kaggle:** [username](https://www.kaggle.com/fatimasadsudipta)
