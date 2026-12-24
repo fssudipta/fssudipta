@@ -43,7 +43,7 @@ I'm a Computer Science and Engineering undergraduate student at **Bangladesh Uni
 | Year | Event | Result |
 |---|---|---|
 | 2026 | BUET Innovista | **Finalist** |
-| 2026 | RUET Datathon | Participant (preliminary stage, ongoing) |
+| 2026 | RUET Datathon | **Team Leader** (Top 50) |
 | 2025 | NASA Space Apps Challenge | **Team Leader**, SARgonauts |
 | 2025 | BUET Hult Prize | **Semifinalist** |
 | 2025 | IUT Datathon 2025 | **Team Leader** (Top 50) |
